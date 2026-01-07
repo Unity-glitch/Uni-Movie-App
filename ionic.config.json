@@ -1,0 +1,7 @@
+{
+  "name": "Uni-Movie-App",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
